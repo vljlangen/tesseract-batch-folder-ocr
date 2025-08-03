@@ -47,7 +47,11 @@ Simple Python script for batch OCR processing of images and PDFs with Finnish la
 
 ## Testing
 
-For testing, you can use the `test_material` folder if available.
+For testing, you can copy `test_page.png` from the `test_material` folder to the `images/` folder. For example:
+
+```bash
+cp test_material/test_page.png images/
+```
 
 ## Notes
 
